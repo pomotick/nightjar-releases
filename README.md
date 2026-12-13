@@ -72,4 +72,4 @@ certutil -hashfile nightjar-windows-amd64.zip SHA256      # Windows: compare wit
 
 ## Help
 
-Questions or problems: [contact us](https://dotily.com/contact).
+[Report a bug or suggest an idea](https://github.com/pomotick/nightjar-releases/issues/new/choose). Reports are public, so for anything private [contact us](https://dotily.com/contact).

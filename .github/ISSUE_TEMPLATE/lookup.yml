@@ -1,0 +1,33 @@
+name: Wrong domain status
+description: A domain shows a status that is not right
+labels: [lookup]
+body:
+  - type: markdown
+    attributes:
+      value: Reports are public. Give the ending rather than the name, unless the name is not private.
+  - type: input
+    id: ending
+    attributes:
+      label: Ending
+      placeholder: .com, .io
+    validations:
+      required: true
+  - type: input
+    id: shown
+    attributes:
+      label: Status Nightjar shows
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: Status you expected, and where you saw it
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Nightjar version
+      description: Shown at the bottom of Settings.
+    validations:
+      required: true

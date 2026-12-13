@@ -1,0 +1,32 @@
+name: Bug
+description: Something does not work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Reports are public. Leave out your domain list, proxy addresses and log file.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: And what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it
+  - type: input
+    id: version
+    attributes:
+      label: Nightjar version
+      description: Shown at the bottom of Settings.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      placeholder: Windows 11, macOS 15, Ubuntu 24.04
+    validations:
+      required: true
