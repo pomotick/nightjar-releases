@@ -9,7 +9,7 @@
 | System | File | Install |
 |---|---|---|
 | Windows 10 or 11 (64-bit) | [nightjar-windows-amd64.zip](https://github.com/pomotick/nightjar-releases/releases/latest/download/nightjar-windows-amd64.zip) | Unzip and run `Nightjar.exe`. If Windows warns you, choose **More info**, then **Run anyway**. |
-| macOS 12 or newer | [nightjar-macos-universal.dmg](https://github.com/pomotick/nightjar-releases/releases/latest/download/nightjar-macos-universal.dmg) | Drag Nightjar to Applications. If macOS blocks it, allow it in **System Settings → Privacy & Security**. |
+| macOS 12 or newer | [nightjar-macos-universal.dmg](https://github.com/pomotick/nightjar-releases/releases/latest/download/nightjar-macos-universal.dmg) | Drag Nightjar to Applications and open it. If macOS blocks it: on macOS 15 or newer, go to **System Settings → Privacy & Security** and choose **Open Anyway**; on 14 or older, Control-click Nightjar, choose **Open**, then **Open** again. |
 | Ubuntu 24.04 or newer (64-bit) | [nightjar-linux-amd64.deb](https://github.com/pomotick/nightjar-releases/releases/latest/download/nightjar-linux-amd64.deb) | `sudo apt install ./nightjar-linux-amd64.deb` |
 
 ## Get started
