@@ -2,7 +2,7 @@
 
 **Know when a domain becomes available, is about to drop or changes.** A free desktop app for Windows, macOS and Ubuntu, by [Dotily](https://dotily.com/desktop). No account needed, and your list stays on your computer.
 
-![Nightjar showing a list of watched domains with their status and expiry dates](screenshot.webp)
+![Nightjar's Find screen showing a scanned list of names with their status, score and ending](screenshot.webp)
 
 ## Download
 
@@ -14,7 +14,7 @@
 
 ## Get started
 
-1. Paste one name or a whole list into the box at the top:
+1. In **Watch**, choose **Paste or import** and paste full domains, one per line:
 
    ```
    example.com
@@ -22,33 +22,39 @@
    example.io
    ```
 
-2. Put names in **buckets** (say *Brand* or *Clients*) and choose which alerts each bucket sends.
+   In **Find**, paste a list to check it, or build names from words and endings.
+
+2. Free has one bucket, **Default**. Choose which alerts it sends in **Settings → Alerts**. Pro adds more buckets, such as *Brand* or *Clients*, each with its own alerts.
 3. Close the window. Nightjar stays in the tray or menu bar and keeps checking.
 
-To find names later, search for part of a name or registrar, or a tag such as `#shortlist`.
+To find names later, use **Filters** and the name search in **Watch**.
 
 ## What the statuses mean
 
 | Status | Meaning | Checked |
 |---|---|---|
-| Available | Nobody has it registered | Every 6 hours |
-| Registered | Taken | Once a day, more often near expiry |
-| Expiring | Close to its expiry date | Every 2 hours |
-| Redemption | Expired, but the owner can still recover it | Every 6 hours |
-| Pending delete | About to be released | Every 10 minutes |
-| On hold | Suspended by the registrar or registry | Every 6 hours |
+| New | Added, not checked yet | When added |
+| Unregistered | The registry has no record of it | Every hour |
+| Taken | Registered | About once a week, and daily while a transfer is pending. Checked again 30 days before expiry |
+| Expiring | Expires within 30 days | Every day |
+| Expired | Past its expiry date, or in the auto-renew period | Every day |
+| Redemption | Expired, but the owner can still restore it | Every hour |
+| Pending delete | About to be released | Every hour, or every 10 minutes inside a known drop window |
+| Can't check | No registry for this ending | Never |
 
-You can make the checks less frequent in **Settings**.
+Each wait is up to 10% longer than these times, so checks never come sooner.
 
 ## Free and Pro
 
 | | Free | Pro |
 |---|---|---|
-| Watched domains | 25 | Unlimited |
-| Buckets | 2 | Unlimited |
+| Watched domains | 1,000 | Unlimited |
+| Names waiting to be checked, at once | 2,000 | Unlimited |
+| Saved lists | 20 | Unlimited |
+| Buckets | 1 | Unlimited |
 | Notifications, CSV export | ✓ | ✓ |
-| CSV import, SOCKS5 proxies | | ✓ |
-| Price | $0 | $79 once, free updates |
+| CSV import into Watch, proxies | | ✓ |
+| Price | $0 | $49 once, free updates |
 
 Pro is not on sale yet. [Ask for it here](https://dotily.com/request-access?plan_code=desktop_pro).
 
@@ -56,8 +62,8 @@ Pro is not on sale yet. [Ask for it here](https://dotily.com/request-access?plan
 
 - **Checks happen only while Nightjar is running.**
 - **Some endings cannot be checked,** such as `.jp`, which offer no RDAP service.
-- **"Available" is not a price.** Premium or reserved names can show as available, so confirm with a registrar.
-- **Updates:** on Windows and macOS choose **Check for updates** in Settings. On Ubuntu, install the newer `.deb`.
+- **"Unregistered" is not a price.** Premium or reserved names can show as unregistered, so confirm with a registrar.
+- **Updates:** in **Settings → General**, choose **Check now**. On Windows and macOS, Nightjar then downloads and installs the update. On Ubuntu, it opens the download page, so install the newer `.deb` from there.
 - **Your data** is in `%AppData%\Nightjar` (Windows), `~/Library/Application Support/Nightjar` (macOS) or `~/.config/Nightjar` (Ubuntu).
 
 ## Check your download
