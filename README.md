@@ -48,9 +48,9 @@ Each wait is up to 10% longer than these times, so checks never come sooner.
 
 | | Free | Pro |
 |---|---|---|
-| Watched domains | 1,000 | Unlimited |
-| Names waiting to be checked, at once | 2,000 | Unlimited |
-| Saved lists | 20 | Unlimited |
+| Watched domains | 200 | Unlimited |
+| Names waiting to be checked, at once | 500 | Unlimited |
+| Saved lists | 5 | Unlimited |
 | Buckets | 1 | Unlimited |
 | Notifications, CSV import and export | ✓ | ✓ |
 | Proxies | | ✓ |
