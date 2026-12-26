@@ -54,7 +54,7 @@ Each wait is up to 10% longer than these times, so checks never come sooner.
 | Buckets | 1 | Unlimited |
 | Notifications, CSV import and export | ✓ | ✓ |
 | Proxies | | ✓ |
-| Price | $0 | $49 once, free updates |
+| Price | $0 | $79 once, free updates |
 
 Pro is not on sale yet. [Ask for it here](https://dotily.com/request-access?plan_code=desktop_pro).
 
