@@ -27,22 +27,22 @@
 2. Free has one bucket, **Default**. Choose which alerts it sends in **Settings → Alerts**. Pro adds more buckets, such as *Brand* or *Clients*, each with its own alerts.
 3. Close the window. Nightjar stays in the tray or menu bar and keeps checking.
 
-To find names later, use **Filters** and the name search in **Watch**.
+To find names later, use **Filters** in **Watch**. It can search by part of a name.
 
 ## What the statuses mean
 
 | Status | Meaning | Checked |
 |---|---|---|
-| New | Added, not checked yet | When added |
+| Not checked yet | Added, waiting for its first check | When added |
 | Unregistered | The registry has no record of it | Every hour |
 | Taken | Registered | About once a week, and daily while a transfer is pending. Checked again 30 days before expiry |
 | Expiring | Expires within 30 days | Every day |
 | Expired | Past its expiry date, or in the auto-renew period | Every day |
 | Redemption | Expired, but the owner can still restore it | Every hour |
 | Pending delete | About to be released | Every hour, or every 10 minutes inside a known drop window |
-| Can't check | No registry for this ending | Never |
+| Can't check | No registry for this ending | Every day, in case one is added |
 
-Each wait is up to 10% longer than these times, so checks never come sooner.
+Waits can be up to 10% longer than these times.
 
 ## Free and Pro
 
@@ -71,9 +71,14 @@ Pro is not on sale yet. [Ask for it here](https://dotily.com/request-access?plan
 Each [release](https://github.com/pomotick/nightjar-releases/releases/latest) includes `SHA256SUMS`. Download it to the same folder, then run:
 
 ```sh
-sha256sum -c SHA256SUMS --ignore-missing                  # Ubuntu
-shasum -a 256 -c SHA256SUMS --ignore-missing              # macOS
-certutil -hashfile nightjar-windows-amd64.zip SHA256      # Windows: compare with the line in SHA256SUMS
+sha256sum -c SHA256SUMS --ignore-missing        # Ubuntu
+shasum -a 256 -c SHA256SUMS --ignore-missing    # macOS
+```
+
+On Windows, run this and compare the result with the line in `SHA256SUMS`:
+
+```bat
+certutil -hashfile nightjar-windows-amd64.zip SHA256
 ```
 
 ## Help
