@@ -65,6 +65,7 @@ Pro is not on sale yet. [Ask for it here](https://dotily.com/request-access?plan
 - **Some endings cannot be checked,** such as `.jp`, which offer no RDAP service.
 - **"Unregistered" is not a price.** Premium or reserved names can show as unregistered, so confirm with a registrar.
 - **Updates:** in **Settings → General**, choose **Check now**. On Windows and macOS, Nightjar then downloads and installs the update. On Ubuntu, it opens the download page, so install the newer `.deb` from there.
+- **License check:** once you enter a license key, Nightjar sends the key and a hashed ID of your computer to dotily.com, then again once a day. It sends no domain names.
 - **Your data** is in `%AppData%\Nightjar` (Windows), `~/Library/Application Support/Nightjar` (macOS) or `~/.config/Nightjar` (Ubuntu).
 
 ## Check your download
