@@ -40,6 +40,7 @@ To find names later, use **Filters** in **Watch**. It can search by part of a na
 | Expired | Past its expiry date, or in the auto-renew period | Every day |
 | Redemption | Expired, but the owner can still restore it | Every hour |
 | Pending delete | About to be released | Every hour, or every 10 minutes inside a known drop window |
+| Not registrable | The registry does not allow this name to be registered | Every day |
 | Can't check | No registry for this ending | Every day, in case one is added |
 
 Waits can be up to 10% longer than these times.
