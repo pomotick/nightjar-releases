@@ -25,7 +25,7 @@
    In **Find**, paste a list to check it, or build names from words and endings.
 
 2. Free has one bucket, **Default**. Choose which alerts it sends in **Settings → Alerts**. Pro adds more buckets, such as *Brand* or *Clients*, each with its own alerts.
-3. Close the window. Nightjar stays in the tray or menu bar and keeps checking.
+3. Close the window. Nightjar stays in the tray or menu bar and keeps checking. On a Linux desktop without a tray, it quits instead.
 
 To find names later, use **Filters** in **Watch**. It can search by part of a name.
 
@@ -65,7 +65,7 @@ Pro is not on sale yet. [Ask for it here](https://dotily.com/request-access?plan
 - **Some endings cannot be checked,** such as `.jp`, which offer no RDAP service.
 - **"Unregistered" is not a price.** Premium or reserved names can show as unregistered, so confirm with a registrar.
 - **Updates:** in **Settings → General**, choose **Check now**. On Windows and macOS, Nightjar then downloads and installs the update. On Ubuntu, it opens the download page, so install the newer `.deb` from there.
-- **License check:** once you enter a license key, Nightjar sends the key and a hashed ID of your computer to dotily.com, then again once a day. It sends no domain names.
+- **License check:** once you enter a license key, Nightjar sends the key, a hashed ID of your computer and its system (Linux, Windows or macOS) to dotily.com, then again once a day. It sends no domain names.
 - **Your data** is in `%AppData%\Nightjar` (Windows), `~/Library/Application Support/Nightjar` (macOS) or `~/.config/Nightjar` (Ubuntu).
 
 ## Check your download
